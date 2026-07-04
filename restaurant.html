@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Plans - Bitcoiner's Web Designs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="../index.html">
+                        <i class="fab fa-bitcoin"></i>
+                        <span>Bitcoiner's Web Designs</span>
+                    </a>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../index.html#plans">Our Plans</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero" style="background: linear-gradient(135deg, #1a1a2e 0%, #e07c1a 100%);">
+        <div class="container">
+            <h1><i class="fas fa-utensils"></i> Restaurant <span class="highlight">Website Plans</span></h1>
+            <p>Delicious designs that will make your restaurant stand out online</p>
+        </div>
+    </section>
+
+    <!-- Video Gallery -->
+    <section class="page-content">
+        <div class="container">
+            <div class="video-grid">
+                <!-- Video 1 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <video controls poster="https://via.placeholder.com/640x360/1a1a2e/ffffff?text=Restaurant+Design+1">
+                            <source src="../assets/videos/restaurant-premium.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="price-tag">$499</div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Premium Restaurant Design</h3>
+                        <p>Modern, elegant design with online ordering, menu display, and reservation system.</p>
+                        <button class="btn-order" onclick="window.location.href='../order-form.html?plan=Premium%20Restaurant%20Design&price=499'">
+                            <i class="fas fa-shopping-cart"></i> Order This Design
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Video 2 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <video controls poster="https://via.placeholder.com/640x360/1a1a2e/ffffff?text=Restaurant+Design+2">
+                            <source src="../assets/videos/restaurant-deluxe.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="price-tag">$799</div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Deluxe Restaurant Suite</h3>
+                        <p>Complete restaurant solution with table booking, QR menu, and loyalty program.</p>
+                        <button class="btn-order" onclick="window.location.href='../order-form.html?plan=Deluxe%20Restaurant%20Suite&price=799'">
+                            <i class="fas fa-shopping-cart"></i> Order This Design
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Video 3 -->
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <video controls poster="https://via.placeholder.com/640x360/1a1a2e/ffffff?text=Restaurant+Design+3">
+                            <source src="../assets/videos/restaurant-ultimate.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <div class="price-tag">$999</div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Ultimate Restaurant Platform</h3>
+                        <p>Full-featured platform with delivery tracking, multi-branch management, and analytics.</p>
+                        <button class="btn-order" onclick="window.location.href='../order-form.html?plan=Ultimate%20Restaurant%20Platform&price=999'">
+                            <i class="fas fa-shopping-cart"></i> Order This Design
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="../index.html" class="back-home">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fab fa-bitcoin"></i>
+                    <span>Bitcoiner's Web Designs</span>
+                    <p>Crafting digital experiences that drive results</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../index.html#plans">Plans</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bitcoiner's Web Designs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Form - Bitcoiner's Web Designs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <i class="fab fa-bitcoin"></i>
+                        <span>Bitcoiner's Web Designs</span>
+                    </a>
+                </div>
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#plans">Our Plans</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Form Page -->
+    <section class="page-hero" style="padding-top: 130px;">
+        <div class="container">
+            <h1>Order Your <span class="highlight">Custom Website</span></h1>
+            <p>Fill in your details and we'll build your dream website</p>
+        </div>
+    </section>
+
+    <section class="page-content">
+        <div class="container">
+            <div class="form-container">
+    <h2><i class="fas fa-pencil-alt" style="color: var(--primary-color);"></i> Order Details</h2>
+    <p>Please provide your information and any customizations you'd like</p>
+
+    <form id="orderForm" onsubmit="sendOrderViaWhatsApp(event)">
+        <div class="form-group">
+            <label for="planName">Selected Plan</label>
+            <input type="text" id="planName" readonly style="background: #f5f5f5; cursor: not-allowed;">
+        </div>
+
+        <div class="form-group">
+            <label for="planPrice">Price</label>
+            <input type="text" id="planPrice" readonly style="background: #f5f5f5; cursor: not-allowed;">
+        </div>
+
+        <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+        </div>
+
+        <div class="form-group">
+            <label for="company">Company/Business Name</label>
+            <input type="text" id="company" placeholder="Enter your company name (optional)">
+        </div>
+
+        <div class="form-group">
+            <label for="customizations">Customizations & Special Requests</label>
+            <textarea id="customizations" rows="4" placeholder="Describe any changes or customizations you'd like to make to the design..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="timeline">Preferred Timeline</label>
+            <select id="timeline">
+                <option value="1-2 weeks">1-2 weeks</option>
+                <option value="2-3 weeks" selected>2-3 weeks</option>
+                <option value="3-4 weeks">3-4 weeks</option>
+                <option value="1+ months">1+ months</option>
+            </select>
+        </div>
+
+       <button type="submit" class="btn-whatsapp-form">
+    <i class="fab fa-whatsapp"></i> Submit Order via WhatsApp
+</button>
+    </form>
+    <div id="formMessage" style="margin-top: 20px;"></div>
+</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fab fa-bitcoin"></i>
+                    <span>Bitcoiner's Web Designs</span>
+                    <p>Crafting digital experiences that drive results</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#plans">Plans</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bitcoiner's Web Designs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
