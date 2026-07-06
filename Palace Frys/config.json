@@ -1,0 +1,11 @@
+{
+    "siteName": "Palace Frys",
+    "adminUsername": "admin",
+    "adminPassword": "palace2026",
+    "sessionTimeout": 3600,
+    "security": {
+        "encryptionKey": "palace_secret_key_2026",
+        "maxLoginAttempts": 5,
+        "lockoutDuration": 900
+    }
+}

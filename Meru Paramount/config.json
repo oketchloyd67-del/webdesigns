@@ -1,0 +1,11 @@
+{
+    "siteName": "Meru Paramount Hotel",
+    "adminUsername": "admin",
+    "adminPassword": "paramount2026",
+    "sessionTimeout": 3600,
+    "security": {
+        "encryptionKey": "paramount_secret_key_2026",
+        "maxLoginAttempts": 5,
+        "lockoutDuration": 900
+    }
+}

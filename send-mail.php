@@ -1,8 +1,8 @@
 <?php
 // ============================================
-// EMAIL CONFIGURATION - CHANGE THIS ONE LINE
+// EMAIL CONFIGURATION 
 // ============================================
-$to_email = "your-email@example.com"; // CHANGE THIS TO YOUR EMAIL
+$to_email = "claimsagency254@gmail.com"; 
 $site_name = "Bitcoiner's Web Designs";
 
 // ============================================

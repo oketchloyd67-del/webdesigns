@@ -193,8 +193,7 @@ function sendViaWhatsApp(event) {
         return;
     }
     
-    // Your WhatsApp number (with country code, no + sign)
-    const whatsappNumber = '254700000000'; // CHANGE THIS TO YOUR NUMBER
+    const whatsappNumber = '254714589375'; 
     
     // Format the message
     const text = `Hello Bitcoiner's Web Designs!%0A%0A` +

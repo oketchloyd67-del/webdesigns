@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logging Out...</title>
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: #1a1a2e;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        .logout-container {
+            text-align: center;
+            animation: fadeIn 0.5s ease;
+        }
+        .logout-container i {
+            font-size: 4rem;
+            color: #d4a373;
+            margin-bottom: 20px;
+        }
+        .logout-container h2 {
+            margin-bottom: 10px;
+        }
+        .logout-container p {
+            color: rgba(255,255,255,0.7);
+        }
+        .logout-container a {
+            color: #d4a373;
+            text-decoration: none;
+        }
+        .logout-container a:hover {
+            text-decoration: underline;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="logout-container">
+        <i class="fas fa-sign-out-alt"></i>
+        <h2>Logging Out...</h2>
+        <p>You have been successfully logged out.</p>
+        <p><a href="login.html">Click here to login again</a></p>
+    </div>
+
+    <script>
+        // Clear session
+        sessionStorage.removeItem('staff_logged_in');
+        sessionStorage.removeItem('staff_username');
+        sessionStorage.removeItem('login_time');
+        sessionStorage.removeItem('last_activity');
+        
+        // Redirect after 2 seconds
+        setTimeout(() => {
+            window.location.href = 'login.html';
+        }, 2000);
+    </script>
+</body>
+</html>

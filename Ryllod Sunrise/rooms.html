@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rooms & Suites - Ryllod Sunrise Lodge</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-sun"></i>
+                    <span>Ryllod <span class="highlight">Sunrise</span></span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html" class="active">Rooms & Suites</a></li>
+                    <li><a href="reservations.html">Reservations</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="login.html" class="staff-link"><i class="fas fa-user-shield"></i> Staff</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our <span>Rooms</span> & Suites</h1>
+            <p>Luxurious accommodation designed for the ultimate safari experience</p>
+        </div>
+    </section>
+
+    <!-- ===== ROOMS SECTION ===== -->
+    <section class="rooms-section">
+        <div class="container">
+            <div class="rooms-grid-full">
+                <!-- Room 1 -->
+                <div class="room-card-full">
+                    <div class="room-image-full">
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&h=400&fit=crop" alt="Deluxe Room" />
+                        <span class="room-badge">Most Popular</span>
+                    </div>
+                    <div class="room-details-full">
+                        <h2>Deluxe Room</h2>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 2 Adults</span>
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-ruler"></i> 45 m²</span>
+                        </div>
+                        <p>Spacious room with panoramic views of the savanna. Features a king-size bed, en-suite bathroom, and private terrace.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-wifi"></i> Free Wi-Fi</span>
+                            <span><i class="fas fa-tv"></i> Smart TV</span>
+                            <span><i class="fas fa-utensils"></i> Breakfast</span>
+                            <span><i class="fas fa-tshirt"></i> Laundry</span>
+                            <span><i class="fas fa-tree"></i> View</span>
+                            <span><i class="fas fa-snowflake"></i> A/C</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">KES 25,000</span>
+                            <span class="per-night">/ night</span>
+                        </div>
+                        <a href="reservations.html?room=Deluxe%20Room" class="btn btn-primary">Book This Room</a>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="room-card-full">
+                    <div class="room-image-full">
+                        <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=600&h=400&fit=crop" alt="Executive Suite" />
+                        <span class="room-badge">Luxury</span>
+                    </div>
+                    <div class="room-details-full">
+                        <h2>Executive Suite</h2>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 2 Adults</span>
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-ruler"></i> 65 m²</span>
+                        </div>
+                        <p>Premium suite with separate living area, luxury amenities, and stunning views. Includes a private balcony.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-wifi"></i> Free Wi-Fi</span>
+                            <span><i class="fas fa-tv"></i> 55" TV</span>
+                            <span><i class="fas fa-utensils"></i> Breakfast</span>
+                            <span><i class="fas fa-tshirt"></i> Laundry</span>
+                            <span><i class="fas fa-couch"></i> Living Area</span>
+                            <span><i class="fas fa-snowflake"></i> A/C</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">KES 35,000</span>
+                            <span class="per-night">/ night</span>
+                        </div>
+                        <a href="reservations.html?room=Executive%20Suite" class="btn btn-primary">Book This Room</a>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card-full">
+                    <div class="room-image-full">
+                        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=600&h=400&fit=crop" alt="Presidential Suite" />
+                        <span class="room-badge">Ultimate Luxury</span>
+                    </div>
+                    <div class="room-details-full">
+                        <h2>Presidential Suite</h2>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 4 Adults</span>
+                            <span><i class="fas fa-bed"></i> Super King</span>
+                            <span><i class="fas fa-ruler"></i> 120 m²</span>
+                        </div>
+                        <p>Ultimate luxury with private terrace, plunge pool, and butler service. The pinnacle of safari accommodation.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-wifi"></i> Free Wi-Fi</span>
+                            <span><i class="fas fa-tv"></i> 65" TV</span>
+                            <span><i class="fas fa-utensils"></i> Breakfast</span>
+                            <span><i class="fas fa-tshirt"></i> Laundry</span>
+                            <span><i class="fas fa-swimming-pool"></i> Private Pool</span>
+                            <span><i class="fas fa-concierge-bell"></i> Butler</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">KES 50,000</span>
+                            <span class="per-night">/ night</span>
+                        </div>
+                        <a href="reservations.html?room=Presidential%20Suite" class="btn btn-primary">Book This Room</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-sun"></i>
+                        <span>Ryllod <span class="highlight">Sunrise</span></span>
+                    </a>
+                    <p>4 Star Luxurious Safari Lodge in Meru National Park.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="reservations.html">Reservations</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Maua-Meru National Park Road</li>
+                        <li><i class="fas fa-phone"></i> +254 722 472771</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ryllod Sunrise Lodge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== WHATSAPP BUTTON ===== -->
+    <a href="https://wa.me/254722472771?text=Hello%20Ryllod%20Sunrise%20Lodge!%20I%20would%20like%20to%20make%20a%20reservation." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+</body>
+</html>

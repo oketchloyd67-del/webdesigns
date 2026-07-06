@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rooms & Suites - Meru Paramount Hotel</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>Meru <span class="highlight">Paramount</span></span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html" class="active">Rooms & Suites</a></li>
+                    <li><a href="reservations.html">Reservations</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="login.html" class="staff-link"><i class="fas fa-user-shield"></i> Staff</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Our <span>Rooms</span> & Suites</h1>
+            <p>Luxurious accommodation designed for your comfort</p>
+        </div>
+    </section>
+
+    <!-- ===== ROOMS SECTION ===== -->
+    <section class="rooms-section">
+        <div class="container">
+            <div class="rooms-grid-full">
+                <!-- Room 1 -->
+                <div class="room-card-full">
+                    <div class="room-image-full">
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&h=400&fit=crop" alt="Standard Room" />
+                        <span class="room-badge">Popular</span>
+                    </div>
+                    <div class="room-details-full">
+                        <h2>Standard Room</h2>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 2 Adults</span>
+                            <span><i class="fas fa-bed"></i> Queen Bed</span>
+                            <span><i class="fas fa-ruler"></i> 35 m²</span>
+                        </div>
+                        <p>Comfortable room with all essential amenities for a relaxing stay. Features a queen-size bed, en-suite bathroom, and work desk.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-wifi"></i> Free Wi-Fi</span>
+                            <span><i class="fas fa-tv"></i> Smart TV</span>
+                            <span><i class="fas fa-utensils"></i> Breakfast</span>
+                            <span><i class="fas fa-tshirt"></i> Laundry</span>
+                            <span><i class="fas fa-snowflake"></i> A/C</span>
+                            <span><i class="fas fa-shower"></i> En-suite</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">KES 8,500</span>
+                            <span class="per-night">/ night</span>
+                        </div>
+                        <a href="reservations.html?room=Standard%20Room" class="btn btn-primary">Book This Room</a>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="room-card-full">
+                    <div class="room-image-full">
+                        <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=600&h=400&fit=crop" alt="Executive Suite" />
+                        <span class="room-badge">Luxury</span>
+                    </div>
+                    <div class="room-details-full">
+                        <h2>Executive Suite</h2>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 2 Adults</span>
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-ruler"></i> 55 m²</span>
+                        </div>
+                        <p>Premium suite with a separate living area, perfect for business travelers and those seeking extra space and comfort.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-wifi"></i> Free Wi-Fi</span>
+                            <span><i class="fas fa-tv"></i> 55" TV</span>
+                            <span><i class="fas fa-utensils"></i> Breakfast</span>
+                            <span><i class="fas fa-tshirt"></i> Laundry</span>
+                            <span><i class="fas fa-couch"></i> Living Area</span>
+                            <span><i class="fas fa-hot-tub"></i> Hot Tub</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">KES 14,000</span>
+                            <span class="per-night">/ night</span>
+                        </div>
+                        <a href="reservations.html?room=Executive%20Suite" class="btn btn-primary">Book This Room</a>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card-full">
+                    <div class="room-image-full">
+                        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=600&h=400&fit=crop" alt="Presidential Suite" />
+                        <span class="room-badge">Ultimate Luxury</span>
+                    </div>
+                    <div class="room-details-full">
+                        <h2>Presidential Suite</h2>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 4 Adults</span>
+                            <span><i class="fas fa-bed"></i> Super King</span>
+                            <span><i class="fas fa-ruler"></i> 95 m²</span>
+                        </div>
+                        <p>The ultimate in luxury accommodation with a private terrace, premium amenities, and personalized butler service.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-wifi"></i> Free Wi-Fi</span>
+                            <span><i class="fas fa-tv"></i> 65" TV</span>
+                            <span><i class="fas fa-utensils"></i> Breakfast</span>
+                            <span><i class="fas fa-tshirt"></i> Laundry</span>
+                            <span><i class="fas fa-swimming-pool"></i> Private Terrace</span>
+                            <span><i class="fas fa-concierge-bell"></i> Butler</span>
+                        </div>
+                        <div class="room-price">
+                            <span class="price">KES 25,000</span>
+                            <span class="per-night">/ night</span>
+                        </div>
+                        <a href="reservations.html?room=Presidential%20Suite" class="btn btn-primary">Book This Room</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-crown"></i>
+                        <span>Meru <span class="highlight">Paramount</span></span>
+                    </a>
+                    <p>Luxury accommodation in the heart of Meru, Kenya.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="reservations.html">Reservations</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Tom Mboya Street, Meru</li>
+                        <li><i class="fas fa-phone"></i> +254 708 152007</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Meru Paramount Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== WHATSAPP BUTTON ===== -->
+    <a href="https://wa.me/254708152007?text=Hello%20Meru%20Paramount%20Hotel!%20I%20would%20like%20to%20make%20a%20reservation." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Meru Paramount Hotel - Luxury accommodation in the heart of Meru, Kenya. Experience comfort, privacy, and exceptional service." />
+    <title>Meru Paramount Hotel - Luxury Accommodation | Meru, Kenya</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-crown"></i>
+                    <span>Meru <span class="highlight">Paramount</span></span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="rooms.html">Rooms & Suites</a></li>
+                    <li><a href="reservations.html">Reservations</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="login.html" class="staff-link"><i class="fas fa-user-shield"></i> Staff</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&h=800&fit=crop');">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=1920&h=800&fit=crop');">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1920&h=800&fit=crop');">
+                <div class="hero-overlay"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i> 9.0/10 • 2+ Reviews
+                </div>
+                <h1>Welcome to <span>Meru Paramount</span></h1>
+                <p>Luxury accommodation in the heart of Meru. Experience comfort, privacy, and exceptional service.</p>
+                <div class="hero-buttons">
+                    <a href="reservations.html" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i> Book Now
+                    </a>
+                    <a href="rooms.html" class="btn btn-outline">
+                        <i class="fas fa-bed"></i> View Rooms
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">9.0</span>
+                        <span class="stat-label">★ Rating</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Service</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">Tom Mboya St</span>
+                        <span class="stat-label">Meru</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="slider-btn" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="section-tag">About Us</div>
+                    <h2>Your Home <span>Away</span> from Home</h2>
+                    <p>Meru Paramount Hotel is a premier accommodation destination located on Tom Mboya Street in the heart of Meru, Kenya.</p>
+                    <p>We offer luxurious rooms with modern amenities including Wi-Fi, hot tub, business centre, and a restaurant. Our hotel is family-friendly and designed to provide the utmost comfort and privacy for all our guests.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-wifi"></i>
+                            <span>Free Wi-Fi</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-utensils"></i>
+                            <span>Restaurant & Bar</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-bath"></i>
+                            <span>Hot Tub</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-users"></i>
+                            <span>Family-Friendly</span>
+                        </div>
+                    </div>
+                    <div class="about-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Tom Mboya Street, Meru</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+254 708 152007</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&h=400&fit=crop" alt="Meru Paramount Hotel" />
+                    <div class="about-image-badge">
+                        <i class="fas fa-crown"></i>
+                        <span>Premium Hotel</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== AMENITIES ===== -->
+    <section class="amenities-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Amenities</div>
+                <h2>Luxury <span>Facilities</span></h2>
+                <p>Everything you need for a perfect stay</p>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Free Wi-Fi</h3>
+                    <p>High-speed internet throughout the hotel</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Restaurant & Bar</h3>
+                    <p>Delicious meals and refreshing drinks</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-hot-tub"></i>
+                    </div>
+                    <h3>Hot Tub</h3>
+                    <p>Relax and unwind in our hot tub</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Business Centre</h3>
+                    <p>Professional facilities for business travelers</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-smoking-ban"></i>
+                    </div>
+                    <h3>Smoke-Free Rooms</h3>
+                    <p>Clean, fresh environment throughout</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Laundry Service</h3>
+                    <p>Professional laundry and dry cleaning</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <h3>Fax & Photocopying</h3>
+                    <p>Business services for your convenience</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Family-Friendly</h3>
+                    <p>Perfect for family stays and vacations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ROOMS PREVIEW ===== -->
+    <section class="rooms-preview">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Accommodation</div>
+                <h2>Our <span>Rooms</span> & Suites</h2>
+                <p>Experience luxury and comfort in every room</p>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=400&h=300&fit=crop" alt="Standard Room" />
+                        <span class="room-price">From KES 8,500</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Standard Room</h3>
+                        <p>Comfortable room with all essential amenities</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> Queen Bed</span>
+                            <span><i class="fas fa-tv"></i> TV</span>
+                            <span><i class="fas fa-wifi"></i> Wi-Fi</span>
+                        </div>
+                        <a href="reservations.html" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=400&h=300&fit=crop" alt="Executive Suite" />
+                        <span class="room-price">From KES 14,000</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Executive Suite</h3>
+                        <p>Premium suite with spacious living area</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> King Bed</span>
+                            <span><i class="fas fa-couch"></i> Living Area</span>
+                            <span><i class="fas fa-hot-tub"></i> Hot Tub</span>
+                        </div>
+                        <a href="reservations.html" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=400&h=300&fit=crop" alt="Presidential Suite" />
+                        <span class="room-price">From KES 25,000</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Presidential Suite</h3>
+                        <p>Ultimate luxury with premium amenities</p>
+                        <div class="room-features">
+                            <span><i class="fas fa-bed"></i> Super King</span>
+                            <span><i class="fas fa-tv"></i> 65" TV</span>
+                            <span><i class="fas fa-concierge-bell"></i> Butler</span>
+                        </div>
+                        <a href="reservations.html" class="btn btn-primary btn-block">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="rooms.html" class="btn btn-outline-dark">View All Rooms <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">Guest Reviews</div>
+                <h2>What Our <span>Guests</span> Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card featured">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"It has privacy and the environment is great. The hotel offers a peaceful retreat in the heart of Meru."</p>
+                    <div class="testimonial-author">
+                        <strong>Gachoya</strong>
+                        <span>July 2023</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Improve on breakfast. The hotel has great potential with amazing service and comfortable rooms."</p>
+                    <div class="testimonial-author">
+                        <strong>Mwanaidi</strong>
+                        <span>June 2023</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"The privacy and environment are great. A perfect place for relaxation and business travel."</p>
+                    <div class="testimonial-author">
+                        <strong>John K.</strong>
+                        <span>August 2023</span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="reviews.html" class="btn btn-outline-dark">Read All Reviews <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA SECTION ===== -->
+    <section class="cta">
+        <div class="cta-pattern"></div>
+        <div class="container">
+            <div class="cta-content">
+                <h2>Experience <span>Luxury</span> in Meru</h2>
+                <p>Book your stay at Meru Paramount Hotel and enjoy the perfect blend of comfort, privacy, and exceptional service.</p>
+                <div class="cta-buttons">
+                    <a href="reservations.html" class="btn btn-primary">
+                        <i class="fas fa-calendar-check"></i> Book Now
+                    </a>
+                    <a href="tel:+254708152007" class="btn btn-outline">
+                        <i class="fas fa-phone"></i> Call Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-crown"></i>
+                        <span>Meru <span class="highlight">Paramount</span></span>
+                    </a>
+                    <p>Luxury accommodation in the heart of Meru, Kenya.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="reservations.html">Reservations</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Tom Mboya Street, Meru</li>
+                        <li><i class="fas fa-phone"></i> +254 708 152007</li>
+                        <li><i class="fas fa-envelope"></i> info@meruparamounthotel.co.ke</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Meru Paramount Hotel. All rights reserved.</p>
+                <p>Made with <i class="fas fa-heart" style="color: #D4A847;"></i> in Meru, Kenya</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== WHATSAPP BUTTON ===== -->
+    <a href="https://wa.me/254708152007?text=Hello%20Meru%20Paramount%20Hotel!%20I%20would%20like%20to%20make%20a%20reservation." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Book via WhatsApp</span>
+    </a>
+
+    <script src="main.js"></script>
+</body>
+</html>

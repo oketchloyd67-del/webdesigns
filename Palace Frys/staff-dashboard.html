@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staff Dashboard - Palace Frys</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>Palace <span class="highlight">Frys</span></span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="reservations.html">Reservations</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="staff-dashboard.html" class="active staff-link"><i class="fas fa-user-shield"></i> Staff</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== STAFF DASHBOARD ===== -->
+    <section class="staff-dashboard">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1><i class="fas fa-user-shield"></i> Staff <span>Dashboard</span></h1>
+                <p>Manage menu items, reviews, and reservations</p>
+            </div>
+
+            <!-- Stats -->
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-utensils"></i></div>
+                    <div>
+                        <span class="stat-number" id="totalMenuItems">11</span>
+                        <span class="stat-label">Menu Items</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+                    <div>
+                        <span class="stat-number" id="totalReservations">8</span>
+                        <span class="stat-label">Reservations</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-star"></i></div>
+                    <div>
+                        <span class="stat-number" id="totalReviews">4</span>
+                        <span class="stat-label">Reviews</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div>
+                        <span class="stat-number" id="totalStaff">8</span>
+                        <span class="stat-label">Staff Members</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabs -->
+            <div class="dashboard-tabs">
+                <button class="dash-tab active" data-tab="menu">Manage Menu</button>
+                <button class="dash-tab" data-tab="reviews">Manage Reviews</button>
+                <button class="dash-tab" data-tab="reservations">Manage Reservations</button>
+            </div>
+
+            <!-- ===== MANAGE MENU ===== -->
+            <div class="dashboard-panel active" id="panel-menu">
+                <div class="panel-header">
+                    <h2><i class="fas fa-utensils"></i> Menu Management</h2>
+                    <button class="btn btn-primary" onclick="openAddMenuModal()">
+                        <i class="fas fa-plus"></i> Add New Item
+                    </button>
+                </div>
+                <div class="table-responsive">
+                    <table class="dashboard-table">
+                        <thead>
+                            <tr>
+                                <th>Item</th>
+                                <th>Category</th>
+                                <th>Price</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="menuTableBody">
+                            <tr>
+                                <td>Signature Fries</td>
+                                <td>Fries</td>
+                                <td>KES 350</td>
+                                <td><span class="status-badge active">Active</span></td>
+                                <td>
+                                    <button class="btn-sm btn-edit" onclick="editMenuItem(this)"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-sm btn-delete" onclick="deleteMenuItem(this)"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Fried Chicken</td>
+                                <td>Chicken</td>
+                                <td>KES 550</td>
+                                <td><span class="status-badge active">Active</span></td>
+                                <td>
+                                    <button class="btn-sm btn-edit" onclick="editMenuItem(this)"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-sm btn-delete" onclick="deleteMenuItem(this)"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Mandazi</td>
+                                <td>Snacks</td>
+                                <td>KES 150</td>
+                                <td><span class="status-badge active">Active</span></td>
+                                <td>
+                                    <button class="btn-sm btn-edit" onclick="editMenuItem(this)"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-sm btn-delete" onclick="deleteMenuItem(this)"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- ===== MANAGE REVIEWS ===== -->
+            <div class="dashboard-panel" id="panel-reviews">
+                <div class="panel-header">
+                    <h2><i class="fas fa-star"></i> Review Management</h2>
+                </div>
+                <div class="table-responsive">
+                    <table class="dashboard-table">
+                        <thead>
+                            <tr>
+                                <th>Guest</th>
+                                <th>Review</th>
+                                <th>Rating</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reviewsTableBody">
+                            <tr>
+                                <td>Desmond G.</td>
+                                <td>Great Food and Fast Service...</td>
+                                <td><span class="rating-badge">5★</span></td>
+                                <td><span class="status-badge approved">Approved</span></td>
+                                <td>
+                                    <button class="btn-sm btn-approve" onclick="approveReview(this)"><i class="fas fa-check"></i></button>
+                                    <button class="btn-sm btn-delete" onclick="deleteReview(this)"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Joy K.</td>
+                                <td>Very very nicely neat hotel...</td>
+                                <td><span class="rating-badge">5★</span></td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                                <td>
+                                    <button class="btn-sm btn-approve" onclick="approveReview(this)"><i class="fas fa-check"></i></button>
+                                    <button class="btn-sm btn-delete" onclick="deleteReview(this)"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- ===== MANAGE RESERVATIONS ===== -->
+            <div class="dashboard-panel" id="panel-reservations">
+                <div class="panel-header">
+                    <h2><i class="fas fa-calendar-check"></i> Reservation Management</h2>
+                </div>
+                <div class="table-responsive">
+                    <table class="dashboard-table">
+                        <thead>
+                            <tr>
+                                <th>Guest</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Guests</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reservationsTableBody">
+                            <tr>
+                                <td>John M.</td>
+                                <td>2026-07-15</td>
+                                <td>19:00</td>
+                                <td>4</td>
+                                <td><span class="status-badge confirmed">Confirmed</span></td>
+                                <td>
+                                    <button class="btn-sm btn-edit" onclick="editReservation(this)"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-sm btn-delete" onclick="deleteReservation(this)"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Jane K.</td>
+                                <td>2026-07-16</td>
+                                <td>20:30</td>
+                                <td>2</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                                <td>
+                                    <button class="btn-sm btn-edit" onclick="editReservation(this)"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-sm btn-delete" onclick="deleteReservation(this)"><i class="fas fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ADD MENU MODAL ===== -->
+    <div class="modal" id="addMenuModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add New Menu Item</h3>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <form id="addMenuForm" onsubmit="addMenuItem(event)">
+                <div class="form-group">
+                    <label>Item Name *</label>
+                    <input type="text" id="newItemName" placeholder="Enter item name" required />
+                </div>
+                <div class="form-group">
+                    <label>Category *</label>
+                    <select id="newItemCategory" required>
+                        <option value="fries">Fries</option>
+                        <option value="chicken">Chicken</option>
+                        <option value="snacks">Snacks</option>
+                        <option value="drinks">Drinks</option>
+                        <option value="combos">Combos</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Price (KES) *</label>
+                    <input type="number" id="newItemPrice" placeholder="Enter price" required />
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea id="newItemDescription" rows="2" placeholder="Describe the dish"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Add Item</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>Palace <span class="highlight">Frys</span></span>
+                    </a>
+                    <p>Staff Management Dashboard</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="reservations.html">Reservations</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Meru-Maua Road, Meru</li>
+                        <li><i class="fas fa-phone"></i> +254 700 000 000</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Palace Frys. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
